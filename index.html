@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIA BEAUTY ACADEMY - Պրեմիում Կատալոգ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #080b10; /* Մուգ գիշերային կապույտ երանգ */
+            --card-bg: #0f141c; /* Սրահի լուսավորությանը համապատասխան մուգ ֆոն */
+            --text-cyan: #7cd0ff; /* Նեոնային սառը կապույտ */
+            --text-light: #f5f8fa;
+            --text-muted: #708090;
+            --border-cyan: rgba(124, 208, 255, 0.2);
+            --luxury-gradient: linear-gradient(135deg, #5eb5f7, #a3daff, #4a9ee0);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+        body { background-color: var(--bg-color); color: var(--text-light); font-family: 'Montserrat', sans-serif; font-weight: 300; display: flex; justify-content: center; padding: 40px 15px; }
+        .container { width: 100%; max-width: 460px; display: flex; flex-direction: column; gap: 35px; }
+        
+        /* ԼՈԳՈՅԻ ԹԱՐՄԱՑՎԱԾ ՀԱՏՎԱԾԸ */
+        .header { text-align: center; padding: 20px 0; display: flex; flex-direction: column; align-items: center; gap: 15px; }
+        .logo-img { 
+            width: 110px; 
+            height: 110px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            border: 2px solid rgba(124, 208, 255, 0.4); 
+            box-shadow: 0 0 20px rgba(124, 208, 255, 0.15);
+        }
+        
+        .academy-title { font-family: 'Cinzel', serif; font-size: 24px; background: var(--luxury-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: 4px; text-transform: uppercase; }
+        .academy-subtitle { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 3px; }
+        .divider { width: 40px; height: 1px; background: var(--luxury-gradient); margin: 5px 0; }
+        .section-block { display: flex; flex-direction: column; gap: 18px; }
+        .section-title { font-family: 'Cinzel', serif; font-size: 14px; letter-spacing: 4px; color: var(--text-cyan); text-align: center; text-transform: uppercase; }
+        .list-container { display: flex; flex-direction: column; gap: 18px; }
+        
+        /* ՔԱՐՏԵՐԻ ՆՈՐ ՈՃԸ */
+        .premium-card { background-color: var(--card-bg); border: 1px solid var(--border-cyan); padding: 22px 20px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .card-main-info { display: flex; justify-content: space-between; align-items: flex-start; gap: 15px; }
+        .item-title { font-family: 'Cinzel', serif; font-size: 13px; color: #ffffff; letter-spacing: 1px; text-transform: uppercase; }
+        .item-price { color: var(--text-cyan); font-size: 14px; white-space: nowrap; font-weight: 400; }
+        .card-details { display: flex; flex-direction: column; gap: 6px; font-size: 11px; color: var(--text-muted); border-left: 1px solid rgba(124, 208, 255, 0.15); padding-left: 12px; }
+        .detail-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+        .detail-item-left { display: flex; gap: 5px; }
+        .detail-label { color: var(--text-light); }
+        
+        /* ԿՈՃԱԿՆԵՐ */
+        .btn-copy { background: transparent; border: 1px solid rgba(124, 208, 255, 0.4); color: var(--text-cyan); padding: 3px 8px; font-size: 9px; font-family: 'Montserrat', sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: 0.2s; }
+        .btn-copy:hover { background: var(--text-cyan); color: #080b10; }
+        .btn-instagram { display: flex; justify-content: center; align-items: center; padding: 18px; background: var(--luxury-gradient); color: #080b10; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 3px; text-decoration: none; box-shadow: 0 10px 30px rgba(94, 181, 247, 0.2); transition: 0.3s; }
+        .btn-instagram:hover { opacity: 0.9; transform: translateY(-1px); }
+        
+        .footer { text-align: center; font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; margin-top: 25px; }
+        .footer span { color: var(--text-cyan); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <!-- Փոփոխված նկարի անունը՝ 11058.png -->
+        <img src="11058.png" alt="LIA BEAUTY ACADEMY" class="logo-img">
+        <h1 class="academy-title">Lia Beauty Academy</h1>
+        <div class="divider"></div>
+        <p class="academy-subtitle">Haute Couture Beauty Hub & Educational Platform</p>
+    </div>
+
+    <div class="section-block">
+        <h2 class="section-title">Educational Programs</h2>
+        <div class="list-container" id="courses-container"></div>
+    </div>
+
+    <div class="section-block">
+        <h2 class="section-title">Exclusive Salon Services</h2>
+        <div class="list-container" id="services-container"></div>
+    </div>
+
+    <a href="https://www.instagram.com/lia_beautyacademy?igsh=ZWo2YThqeXUyMjZ0" target="_blank" class="btn-instagram">📸 FOLLOW ON INSTAGRAM</a>
+    
+    <div class="footer">© 2026 LIA BEAUTY ACADEMY<br>Handcrafted by <span>RegisCode</span></div>
+</div>
+
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+    import { getFirestore, collection, query, orderBy, onSnapshot } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+        apiKey: "AIzaSyDJJDcKFuShAA_2_q6bvD02RFfGAlx81vM",
+        authDomain: "nail-857cc.firebaseapp.com",
+        projectId: "nail-857cc",
+        storageBucket: "nail-857cc.firebasestorage.app",
+        messagingSenderId: "822930796145",
+        appId: "1:822930796145:web:a60134f9c5d3e88ebbb5d0",
+        measurementId: "G-CYN29Z9NPQ"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const coursesContainer = document.getElementById('courses-container');
+    const servicesContainer = document.getElementById('services-container');
+
+    window.copyToClipboard = function(text, buttonElement) {
+        navigator.clipboard.writeText(text).then(() => {
+            const originalText = buttonElement.innerText;
+            buttonElement.innerText = "Copied!";
+            buttonElement.style.borderColor = "#fff";
+            buttonElement.style.color = "#fff";
+            setTimeout(() => {
+                buttonElement.innerText = originalText;
+                buttonElement.style.borderColor = "rgba(124, 208, 255, 0.4)";
+                buttonElement.style.color = "var(--text-cyan)";
+            }, 1500);
+        }).catch(err => {
+            console.error('Չհաջողվեց պատճենել: ', err);
+        });
+    };
+
+    const q = query(collection(db, "beauty_catalog"), orderBy("createdAt", "desc"));
+    onSnapshot(q, (querySnapshot) => {
+        coursesContainer.innerHTML = '';
+        servicesContainer.innerHTML = '';
+        
+        querySnapshot.forEach((doc) => {
+            const data = doc.data();
+            const phoneNumber = data.phone ? data.phone : "+37499000000";
+            
+            const cardHtml = `
+                <div class="premium-card">
+                    <div class="card-main-info">
+                        <h3 class="item-title">${data.title}</h3>
+                        <span class="item-price">${data.price}</span>
+                    </div>
+                    <div class="card-details">
+                        ${data.detail ? `<div class="detail-item"><div class="detail-item-left"><span>⏱ Տևողությունը՝</span><span class="detail-label">${data.detail}</span></div></div>` : ''}
+                        <div class="detail-item"><div class="detail-item-left"><span>👑 Մասնագետ՝</span><span class="detail-label">${data.master}</span></div></div>
+                        <div class="detail-item">
+                            <div class="detail-item-left"><span>📞 Կապ՝</span><span class="detail-label">${phoneNumber}</span></div>
+                            <button class="btn-copy" onclick="copyToClipboard('${phoneNumber}', this)">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            if(data.type === 'course') {
+                coursesContainer.insertAdjacentHTML('beforeend', cardHtml);
+            } else {
+                servicesContainer.insertAdjacentHTML('beforeend', cardHtml);
+            }
+        });
+    });
+</script>
+</body>
+</html>
